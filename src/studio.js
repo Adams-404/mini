@@ -459,7 +459,7 @@ elBtnRecord.addEventListener('click', () => {
     return;
   }
   if (!canvas.captureStream || typeof MediaRecorder === 'undefined') {
-    elExportStatus.textContent = 'Video recording is not supported in this browser — use Save PNG or scripts/export_gif.py.';
+    elExportStatus.textContent = 'Video recording is not supported in this browser: use Save PNG or scripts/export_gif.py.';
     return;
   }
   const stream = canvas.captureStream(30);
@@ -481,7 +481,7 @@ elBtnRecord.addEventListener('click', () => {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     elBtnRecord.classList.remove('recording');
     elBtnRecord.textContent = 'Record Clip (WebM)';
-    elExportStatus.textContent = `Saved atoms404-${currentActivity.id}.webm — ready for Instagram Reels / CapCut!`;
+    elExportStatus.textContent = `Saved atoms404-${currentActivity.id}.webm: ready for Instagram Reels / CapCut!`;
   };
   mediaRecorder.start();
   elBtnRecord.classList.add('recording');
