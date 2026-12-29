@@ -1,6 +1,6 @@
-<img align="right" src="./assets/gifs/full-showcase.gif" width="125" alt="Atoms-404" />
+<img align="right" src="./assets/gifs/full-showcase.gif" width="125" alt="Mini" />
 
-### atoms404
+### mini
 
 Pixel-art alter ego of **[@Adams-404](https://github.com/Adams-404)**.
 
@@ -20,7 +20,7 @@ Scientist in a lab coat. Engineer at the terminal. Built from a 20-pose custom s
 
 ### What's Inside
 
-- **20 Pixel-Art Poses** (`assets/atoms404-atlas.png`, `assets/atlas.json`): idle, waving, laptop coding, cyan-glow flow state, Eureka lightbulb, glowing lab flask, magnifying glass, reading papers, deep thinking, presenting, coffee break, headphones, late-night yawn, victory jump, and walking.
+- **20 Pixel-Art Poses** (`assets/mini-atlas.png`, `assets/atlas.json`): idle, waving, laptop coding, cyan-glow flow state, Eureka lightbulb, glowing lab flask, magnifying glass, reading papers, deep thinking, presenting, coffee break, headphones, late-night yawn, victory jump, and walking.
 - **160 Activities & Reactions** (`src/activities.js`): 40 coding & systems, 35 biology & lab, 30 AI & ML, 30 daily vibes, and 25 interactive reactions.
 - **Companion Studio** (`index.html`): live canvas stage with 1:1, 9:16, and 16:9 framing, chroma-green backdrop, editable speech bubbles, autonomous Alive Mode, PNG snapshots, and 30fps WebM clip recording.
 - **GIF Builder CLI** (`scripts/export_gif.py`): assemble any custom pose loop into a transparent GIF from the terminal.
@@ -30,8 +30,8 @@ Scientist in a lab coat. Engineer at the terminal. Built from a 20-pose custom s
 ### Run the Studio
 
 ```bash
-git clone https://github.com/Adams-404/atoms404.git
-cd atoms404
+git clone https://github.com/Adams-404/mini.git
+cd mini
 python3 -m http.server 8080
 ```
 

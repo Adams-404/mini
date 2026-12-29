@@ -1,7 +1,7 @@
 /**
- * Atoms-404 Activity & Interaction Catalog (160 curated activities)
+ * Mini Activity & Interaction Catalog (160 curated activities)
  *
- * Available poses in assets/atoms404-atlas.png:
+ * Available poses in assets/mini-atlas.png:
  * idle, wave_up, wave_hi, idle_alt,
  * laptop_hold, laptop_type, laptop_flow, eureka,
  * flask_inspect, flask_sparkle, walk_1, walk_2,
@@ -269,7 +269,7 @@ export const ACTIVITIES = [
     ['brainstorm-walk', 'Walking Brainstorm', 'Best ideas never happen sitting still.', 'walkPatrol', 'bulb'],
     ['book-club', 'Deep Reading Hour', 'Learning from first principles.', 'labStudy', 'sparkle'],
     ['celebrate-stars', 'New GitHub Stars!', 'Appreciate everyone checking out the repo!', 'victoryJump', 'confetti'],
-    ['reel-recording', 'Recording IG Reel', 'Lights, pixels, action: Atoms-404 live!', 'presentDemo', 'sparkle'],
+    ['reel-recording', 'Recording IG Reel', 'Lights, pixels, action: Mini live!', 'presentDemo', 'sparkle'],
     ['chai-vibes', 'Spiced Tea Focus', 'Warm mug, clean markdown, good energy.', 'coffeeChill', 'coffee'],
     ['focus-lock', 'Do Not Disturb Mode', 'Notifications off. Deep work for 90 mins.', 'musicGroove', 'music'],
     ['eureka-walk', 'Aha! Mid-Walk', 'Had to stop walking to write this down.', 'codeEureka', 'bulb'],
@@ -280,7 +280,7 @@ export const ACTIVITIES = [
   ]),
 
   ...makeList('reactions', '#f472b6', [
-    ['react-hello', 'Say Hello', 'Yo! Welcome to Atoms-404.', 'waveGreet', 'heart'],
+    ['react-hello', 'Say Hello', 'Yo! Welcome to Mini.', 'waveGreet', 'heart'],
     ['react-poke', 'Poke Companion', 'Hey! I’m in the middle of a build!', 'waveGreet', 'sparkle'],
     ['react-coffee', 'Give Coffee', 'Appreciate the caffeine boost!', 'coffeeChill', 'coffee'],
     ['react-bug', 'Drop a Bug', 'A wild bug appeared! Hunting it down...', 'codeDebug', 'bug'],

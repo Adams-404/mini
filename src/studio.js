@@ -64,7 +64,7 @@ async function init() {
       const i = new Image();
       i.onload = () => resolve(i);
       i.onerror = reject;
-      i.src = './assets/atoms404-atlas.png';
+      i.src = './assets/mini-atlas.png';
     }),
   ]);
   atlasMeta = metaRes;
@@ -400,7 +400,7 @@ function renderFrame(frame, dtSec) {
     ctx.font = '600 15px Inter, -apple-system, sans-serif';
     ctx.fillStyle = isLight ? 'rgba(15, 23, 42, 0.55)' : 'rgba(226, 232, 240, 0.55)';
     ctx.textAlign = 'left';
-    ctx.fillText(`@Adams-404 · atoms404`, 24, h - 24);
+    ctx.fillText(`@Adams-404 · mini`, 24, h - 24);
     ctx.textAlign = 'right';
     ctx.fillStyle = currentActivity.accent || '#2dd4bf';
     ctx.fillText(currentActivity.name, w - 24, h - 24);
@@ -447,10 +447,10 @@ elSearch.addEventListener('input', renderCatalog);
 
 elBtnSnapshot.addEventListener('click', () => {
   const link = document.createElement('a');
-  link.download = `atoms404-${currentActivity.id}.png`;
+  link.download = `mini-${currentActivity.id}.png`;
   link.href = canvas.toDataURL('image/png');
   link.click();
-  elExportStatus.textContent = `Saved atoms404-${currentActivity.id}.png`;
+  elExportStatus.textContent = `Saved mini-${currentActivity.id}.png`;
 });
 
 elBtnRecord.addEventListener('click', () => {
@@ -476,12 +476,12 @@ elBtnRecord.addEventListener('click', () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `atoms404-${currentActivity.id}.webm`;
+    a.download = `mini-${currentActivity.id}.webm`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     elBtnRecord.classList.remove('recording');
     elBtnRecord.textContent = 'Record Clip (WebM)';
-    elExportStatus.textContent = `Saved atoms404-${currentActivity.id}.webm: ready for Instagram Reels / CapCut!`;
+    elExportStatus.textContent = `Saved mini-${currentActivity.id}.webm: ready for Instagram Reels / CapCut!`;
   };
   mediaRecorder.start();
   elBtnRecord.classList.add('recording');

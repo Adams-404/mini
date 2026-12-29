@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export custom transparent GIFs from assets/atoms404-atlas.png."""
+"""Export custom transparent GIFs from assets/mini-atlas.png."""
 
 import argparse
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-ATLAS_IMG = ROOT / "assets" / "atoms404-atlas.png"
+ATLAS_IMG = ROOT / "assets" / "mini-atlas.png"
 ATLAS_JSON = ROOT / "assets" / "atlas.json"
 
 
@@ -27,7 +27,7 @@ def main() -> None:
     available = ", ".join(meta["poses"].keys())
 
     parser = argparse.ArgumentParser(
-        description="Build a transparent GIF from Atoms-404 sprite poses."
+        description="Build a transparent GIF from Mini sprite poses."
     )
     parser.add_argument(
         "--poses",
@@ -42,8 +42,8 @@ def main() -> None:
     )
     parser.add_argument(
         "--out",
-        default="custom-atoms404.gif",
-        help="Output GIF path (default: custom-atoms404.gif)",
+        default="custom-mini.gif",
+        help="Output GIF path (default: custom-mini.gif)",
     )
     args = parser.parse_args()
 
