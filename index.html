@@ -2,100 +2,129 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
   <title>mini | Interactive Companion Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20,400,0,0&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="brand-dot"></span>
+      <span class="brand-dot" aria-hidden="true"></span>
       <h1>mini</h1>
-      <span class="brand-tag">160 Activities · Pixel Lab Companion</span>
+      <span class="brand-tag">160 activities</span>
     </div>
     <div class="topbar-actions">
-      <button id="btn-alive" class="btn btn-toggle active" title="Autonomous mode cycles activities and walks on its own">
-        Alive Mode: ON
+      <button id="btn-alive" class="btn btn-toggle active" title="Toggle autonomous activity loop">
+        <span class="ms" id="icon-alive">play_circle</span>
+        <span id="label-alive">Alive</span>
       </button>
-      <button id="btn-random" class="btn">Surprise Me</button>
-      <a class="btn btn-ghost" href="https://github.com/Adams-404/mini" target="_blank" rel="noopener">GitHub</a>
+      <button id="btn-random" class="btn" title="Pick a random activity">
+        <span class="ms">shuffle</span>
+        <span class="hide-xs">Random</span>
+      </button>
+      <a class="btn btn-icon-only" href="https://github.com/Adams-404/mini" target="_blank" rel="noopener" aria-label="View on GitHub" title="GitHub">
+        <span class="ms">code</span>
+      </a>
     </div>
   </header>
 
   <main class="workspace">
-    <!-- Left / Top: Live Stage & Social Export Controls -->
-    <section class="stage-panel">
-      <div class="stage-header">
-        <div>
-          <div id="current-category" class="pill">Coding &amp; Systems</div>
+    <!-- Stage & Export Panel -->
+    <section class="panel stage-panel">
+      <div class="stage-meta">
+        <div class="meta-text">
+          <span id="current-category" class="pill">Coding &amp; Systems</span>
           <h2 id="current-title">Shipping to Production</h2>
         </div>
-        <div class="quick-reactions" aria-label="Quick reactions">
-          <button class="chip-btn" data-react="react-hello" title="Wave">👋 Wave</button>
-          <button class="chip-btn" data-react="react-code" title="Code">💻 Code</button>
-          <button class="chip-btn" data-react="react-eureka" title="Eureka">💡 Eureka</button>
-          <button class="chip-btn" data-react="react-dna" title="Lab">🧪 Lab</button>
-          <button class="chip-btn" data-react="react-coffee" title="Coffee">☕ Coffee</button>
-          <button class="chip-btn" data-react="react-music" title="Music">🎧 Vibes</button>
-        </div>
+      </div>
+
+      <div class="reaction-rail" aria-label="Quick reactions">
+        <button class="chip-btn" data-react="react-hello"><span class="ms">waving_hand</span>Wave</button>
+        <button class="chip-btn" data-react="react-code"><span class="ms">terminal</span>Code</button>
+        <button class="chip-btn" data-react="react-eureka"><span class="ms">lightbulb</span>Eureka</button>
+        <button class="chip-btn" data-react="react-dna"><span class="ms">science</span>Lab</button>
+        <button class="chip-btn" data-react="react-coffee"><span class="ms">coffee</span>Coffee</button>
+        <button class="chip-btn" data-react="react-music"><span class="ms">headphones</span>Vibes</button>
+        <button class="chip-btn" data-react="react-walk"><span class="ms">directions_walk</span>Walk</button>
+        <button class="chip-btn" data-react="react-celebrate"><span class="ms">celebration</span>Win</button>
       </div>
 
       <div class="canvas-shell">
         <canvas id="stage-canvas" width="720" height="720"></canvas>
-        <div class="stage-hint">Tap / click Mini on the stage to interact</div>
+        <div class="stage-hint">
+          <span class="ms">touch_app</span>
+          <span>Tap Mini on the stage to trigger a reaction</span>
+        </div>
       </div>
 
-      <!-- Social / Instagram Creator Bar -->
       <div class="creator-controls">
-        <div class="control-row">
+        <div class="caption-row">
           <label class="field grow">
-            <span>Speech Bubble Caption (for IG / Reels / Posts)</span>
-            <input id="input-caption" type="text" placeholder="Type any custom caption..." maxlength="110" />
+            <span class="field-label">Speech bubble</span>
+            <input id="input-caption" type="text" placeholder="Write any caption for IG or Reels..." maxlength="110" />
           </label>
-          <label class="check-field">
+        </div>
+
+        <div class="toggle-row">
+          <label class="switch-chip">
             <input id="toggle-bubble" type="checkbox" checked />
+            <span class="ms">chat_bubble</span>
             <span>Bubble</span>
           </label>
-          <label class="check-field">
+          <label class="switch-chip">
             <input id="toggle-watermark" type="checkbox" checked />
-            <span>@Adams-404</span>
+            <span class="ms">alternate_email</span>
+            <span>Adams-404</span>
           </label>
         </div>
 
-        <div class="control-row wrap">
+        <div class="select-grid">
           <label class="field">
-            <span>Format</span>
+            <span class="field-label">Format</span>
             <select id="select-aspect">
-              <option value="1:1" selected>1:1: Instagram Post (720×720)</option>
-              <option value="9:16">9:16: IG Reels / Story (540×960)</option>
-              <option value="16:9">16:9: Wide / X / Banner (960×540)</option>
+              <option value="1:1" selected>1:1 IG Post</option>
+              <option value="9:16">9:16 Reels / Story</option>
+              <option value="16:9">16:9 Wide</option>
             </select>
           </label>
 
           <label class="field">
-            <span>Backdrop</span>
+            <span class="field-label">Backdrop</span>
             <select id="select-theme">
-              <option value="obsidian" selected>Obsidian Lab</option>
-              <option value="github-dark">GitHub Dark</option>
-              <option value="clean-light">Clean Light</option>
-              <option value="teal-grid">Bio-Teal Grid</option>
-              <option value="chroma-green">Chroma Green (CapCut Overlay)</option>
+              <option value="true-black" selected>True Black</option>
+              <option value="black-grid">Black Grid</option>
+              <option value="clean-light">Clean White</option>
+              <option value="chroma-green">Chroma Green</option>
             </select>
           </label>
-
-          <div class="export-group">
-            <button id="btn-snapshot" class="btn">Save PNG</button>
-            <button id="btn-record" class="btn btn-primary">Record Clip (WebM)</button>
-          </div>
         </div>
-        <div id="export-status" class="export-status"></div>
+
+        <div class="export-grid">
+          <button id="btn-snapshot" class="btn btn-full">
+            <span class="ms">photo_camera</span>
+            <span>Save PNG</span>
+          </button>
+          <button id="btn-record" class="btn btn-primary btn-full">
+            <span class="ms" id="icon-record">videocam</span>
+            <span id="label-record">Record Clip</span>
+          </button>
+        </div>
+
+        <div id="export-status" class="export-status" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- Right: 160-Activity Explorer -->
-    <aside class="catalog-panel">
+    <!-- 160-Activity Explorer -->
+    <aside class="panel catalog-panel">
       <div class="catalog-top">
-        <input id="search-input" type="search" placeholder="Search 160 activities (e.g. laptop, PCR, coffee, eureka)..." />
+        <div class="search-box">
+          <span class="ms">search</span>
+          <input id="search-input" type="search" placeholder="Search 160 activities..." />
+        </div>
         <div id="category-tabs" class="category-tabs"></div>
       </div>
       <div id="activity-count" class="activity-count"></div>
