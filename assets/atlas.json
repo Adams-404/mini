@@ -1,0 +1,108 @@
+{
+  "cellWidth": 142,
+  "cellHeight": 240,
+  "cols": 4,
+  "rows": 5,
+  "poses": {
+    "idle": {
+      "row": 0,
+      "col": 0,
+      "index": 0
+    },
+    "wave_up": {
+      "row": 0,
+      "col": 1,
+      "index": 1
+    },
+    "wave_hi": {
+      "row": 0,
+      "col": 2,
+      "index": 2
+    },
+    "idle_alt": {
+      "row": 0,
+      "col": 3,
+      "index": 3
+    },
+    "laptop_hold": {
+      "row": 1,
+      "col": 0,
+      "index": 4
+    },
+    "laptop_type": {
+      "row": 1,
+      "col": 1,
+      "index": 5
+    },
+    "laptop_flow": {
+      "row": 1,
+      "col": 2,
+      "index": 6
+    },
+    "eureka": {
+      "row": 1,
+      "col": 3,
+      "index": 7
+    },
+    "flask_inspect": {
+      "row": 2,
+      "col": 0,
+      "index": 8
+    },
+    "flask_sparkle": {
+      "row": 2,
+      "col": 1,
+      "index": 9
+    },
+    "walk_1": {
+      "row": 2,
+      "col": 2,
+      "index": 10
+    },
+    "walk_2": {
+      "row": 2,
+      "col": 3,
+      "index": 11
+    },
+    "coffee": {
+      "row": 3,
+      "col": 0,
+      "index": 12
+    },
+    "music": {
+      "row": 3,
+      "col": 1,
+      "index": 13
+    },
+    "sleepy": {
+      "row": 3,
+      "col": 2,
+      "index": 14
+    },
+    "victory": {
+      "row": 3,
+      "col": 3,
+      "index": 15
+    },
+    "magnify": {
+      "row": 4,
+      "col": 0,
+      "index": 16
+    },
+    "read": {
+      "row": 4,
+      "col": 1,
+      "index": 17
+    },
+    "think": {
+      "row": 4,
+      "col": 2,
+      "index": 18
+    },
+    "present": {
+      "row": 4,
+      "col": 3,
+      "index": 19
+    }
+  }
+}

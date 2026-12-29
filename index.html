@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atoms-404 — Interactive Companion Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <h1>atoms404</h1>
+      <span class="brand-tag">160 Activities · Pixel Lab Companion</span>
+    </div>
+    <div class="topbar-actions">
+      <button id="btn-alive" class="btn btn-toggle active" title="Autonomous mode cycles activities and walks on its own">
+        Alive Mode: ON
+      </button>
+      <button id="btn-random" class="btn">Surprise Me</button>
+      <a class="btn btn-ghost" href="https://github.com/Adams-404/atoms404" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left / Top: Live Stage & Social Export Controls -->
+    <section class="stage-panel">
+      <div class="stage-header">
+        <div>
+          <div id="current-category" class="pill">Coding &amp; Systems</div>
+          <h2 id="current-title">Shipping to Production</h2>
+        </div>
+        <div class="quick-reactions" aria-label="Quick reactions">
+          <button class="chip-btn" data-react="react-hello" title="Wave">👋 Wave</button>
+          <button class="chip-btn" data-react="react-code" title="Code">💻 Code</button>
+          <button class="chip-btn" data-react="react-eureka" title="Eureka">💡 Eureka</button>
+          <button class="chip-btn" data-react="react-dna" title="Lab">🧪 Lab</button>
+          <button class="chip-btn" data-react="react-coffee" title="Coffee">☕ Coffee</button>
+          <button class="chip-btn" data-react="react-music" title="Music">🎧 Vibes</button>
+        </div>
+      </div>
+
+      <div class="canvas-shell">
+        <canvas id="stage-canvas" width="720" height="720"></canvas>
+        <div class="stage-hint">Tap / click Atoms-404 on the stage to interact</div>
+      </div>
+
+      <!-- Social / Instagram Creator Bar -->
+      <div class="creator-controls">
+        <div class="control-row">
+          <label class="field grow">
+            <span>Speech Bubble Caption (for IG / Reels / Posts)</span>
+            <input id="input-caption" type="text" placeholder="Type any custom caption..." maxlength="110" />
+          </label>
+          <label class="check-field">
+            <input id="toggle-bubble" type="checkbox" checked />
+            <span>Bubble</span>
+          </label>
+          <label class="check-field">
+            <input id="toggle-watermark" type="checkbox" checked />
+            <span>@Adams-404</span>
+          </label>
+        </div>
+
+        <div class="control-row wrap">
+          <label class="field">
+            <span>Format</span>
+            <select id="select-aspect">
+              <option value="1:1" selected>1:1 — Instagram Post (720×720)</option>
+              <option value="9:16">9:16 — IG Reels / Story (540×960)</option>
+              <option value="16:9">16:9 — Wide / X / Banner (960×540)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Backdrop</span>
+            <select id="select-theme">
+              <option value="obsidian" selected>Obsidian Lab</option>
+              <option value="github-dark">GitHub Dark</option>
+              <option value="clean-light">Clean Light</option>
+              <option value="teal-grid">Bio-Teal Grid</option>
+              <option value="chroma-green">Chroma Green (CapCut Overlay)</option>
+            </select>
+          </label>
+
+          <div class="export-group">
+            <button id="btn-snapshot" class="btn">Save PNG</button>
+            <button id="btn-record" class="btn btn-primary">Record Clip (WebM)</button>
+          </div>
+        </div>
+        <div id="export-status" class="export-status"></div>
+      </div>
+    </section>
+
+    <!-- Right: 160-Activity Explorer -->
+    <aside class="catalog-panel">
+      <div class="catalog-top">
+        <input id="search-input" type="search" placeholder="Search 160 activities (e.g. laptop, PCR, coffee, eureka)..." />
+        <div id="category-tabs" class="category-tabs"></div>
+      </div>
+      <div id="activity-count" class="activity-count"></div>
+      <div id="activity-grid" class="activity-grid"></div>
+    </aside>
+  </main>
+
+  <script type="module" src="./src/studio.js"></script>
+</body>
+</html>
