@@ -245,8 +245,8 @@ function drawSpeechBubble(text, cx, topY, theme) {
   const by = Math.max(24, topY - boxH - 16);
 
   ctx.save();
-  ctx.fillStyle = isLight ? '#000000' : '#0f0f0f';
-  ctx.strokeStyle = isLight ? '#000000' : '#2a2a2a';
+  ctx.fillStyle = '#000000';
+  ctx.strokeStyle = isLight ? '#000000' : '#2e2e2e';
   ctx.lineWidth = 2;
 
   roundRect(ctx, bx, by, boxW, boxH, 12);
